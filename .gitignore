@@ -1,0 +1,17 @@
+# Reference screenshots (not part of the project)
+reference material/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if serve was installed locally)
+node_modules/
+package-lock.json
